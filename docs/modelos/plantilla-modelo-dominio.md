@@ -69,3 +69,13 @@ Registra preguntas concretas y aspectos aplazados. Si utilizas una propuesta pro
 ## 7 Revisión y evolución
 
 Resume el estado del modelo y las decisiones revisadas. Guarda el documento y sus imágenes en el mismo commit para poder recuperar una versión completa.
+
+
+
+
+
+
+
+
+<img width="1566" height="839" alt="image" src="https://github.com/user-attachments/assets/f5696024-3c20-4807-9ac6-763cfd9c0d86" />
+
